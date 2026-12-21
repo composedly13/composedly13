@@ -42,7 +42,7 @@ Interested in audio source separation and spatial audio.
 <td width="50%" valign="top">
 <p align="center"><img src="assets/safewave.png" width="72" height="72" alt="SafeWave logo"><br>
 <b><a href="https://github.com/composedly13/SafeWave">SafeWave</a></b> <code>private</code><br>
-<sub>Capstone design, DCS Fall 2026 Gold Award</sub></p>
+<sub>AI·SW Festival 2026 Silver Award, DCS Fall 2026 Gold Award</sub></p>
 <p>Fall detection at home that adds an impact-sound score to the Wi-Fi CSI change measured by five ESP32-S3 boards on the walls.</p>
 <p><b>My part:</b> first author of the journal paper; board firmware, CSI recording and analysis.</p>
 <p><code>Wi-Fi CSI</code> <code>ESP32-S3</code> <code>YAMNet</code> <code>Raspberry Pi 5</code><br>
@@ -55,28 +55,33 @@ Interested in audio source separation and spatial audio.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/timeline-dark.png">
-  <img src="assets/timeline-light.png" alt="2026 timeline: four competition awards and four conference papers">
+  <img src="assets/timeline-light.png" alt="2026 timeline: five competition awards and four conference papers">
 </picture>
 
 <details>
-<summary><b>수상과 논문 전체 목록</b></summary>
+<summary><b>수상과 학회 발표 전체 목록</b></summary>
 
-**수상**
+**2026 학회 발표**
 
-- 2026.12 한국디지털콘텐츠학회 2026 추계종합학술대회 대학생논문경진대회 금상, 동상 (아래 논문 1, 2)
-- 2026.10 지능형 홈(AI@Home) Matter AX Sprint 2026 우수상(한국AI스마트홈산업협회장상), 팀 딸깍, GoNoGo
-- 2026.08 내일路 해커톤 2026 대상(인천국제공항공사 사장상, 한국철도공사 사장상), 팀 드르륵, Drrk
-- 2026.08 2026 AI·SW중심대학 디지털 경진대회 AI 부문 후원기업상, 팀 토큰강도
-- 2026.07 한국디지털콘텐츠학회 2026 하계종합학술대회 대학생논문경진대회 동상 (아래 논문 4)
-- 2026.05 AI Hack Camp 2026 최우수상(국립중앙과학관장상), 팀 CSI, Aitkoo
-- 2025.02 한신 AI 아트코딩 해커톤 경진대회 최우수상
+- [11.20] DCS 2026년 추계종합학술대회 및 대학생논문경진대회, 「독거 노인 낙상 감지 시스템 구현을 위한 Wi-Fi CSI · 음향 도메인의 멀티모달과 LLM 융합 판단 성능 평가」
+- [11.20] DCS 2026년 추계종합학술대회 및 대학생논문경진대회, 「ESP32 기반 Wi-Fi CSI의 리플 부호 반전 분석과 대응 비교」
+- [10.17] 2026년 한국음성학회 · 조선대학교 인문데이터과학연구소 가을 공동학술대회, 「DCASE2026 음향 장면의 공간 의미론적 분할에 관한 탐색 연구」
+- [07.03] DCS 2026년 하계종합학술대회 및 대학생논문경진대회, 「WiFi CSI 및 음향 데이터의 멀티모달 융합을 통한 독거노인 낙상 감지 시스템 설계 방향 고찰」
 
-**논문** (국내 학술대회 발표논문집)
+**2026 수상**
 
-1. 김태연, 노진산, 소민섭, 이대경, 이양선, 「독거 노인 낙상 감지 시스템 구현을 위한 Wi-Fi CSI · 음향 도메인의 멀티모달과 LLM 융합 판단 성능 평가」, 한국디지털콘텐츠학회 2026 추계종합학술대회, pp. 323–324. 금상.
-2. 김태연, 이양선, 「ESP32 기반 Wi-Fi CSI의 리플 부호 반전 분석과 대응 비교」, 한국디지털콘텐츠학회 2026 추계종합학술대회, pp. 546–547. 동상.
-3. 김태연 외, DCASE 2026 Task 4 소리 장면의 공간 의미론적 분할 탐색 연구, 한국음성학회 2026 가을 학술대회.
-4. 소민섭, 김태연, 노진산, 이대경, 이양선, 「WiFi CSI 및 음향 데이터의 멀티모달 융합을 통한 독거노인 낙상 감지 시스템 설계」, 한국디지털콘텐츠학회 2026 하계종합학술대회. 동상.
+- [11.23] 2026 한신 AI·SW 페스티벌 은상 (AI·SW대학장상)
+- [11.20] 2026 한국디지털콘텐츠학회 추계종합학술대회 대학생논문경진대회 금상
+- [11.20] 2026 한국디지털콘텐츠학회 추계종합학술대회 대학생논문경진대회 동상
+- [10.16] 지능형홈(AI@Home) matter AX Sprint 2026 우수상 (한국AI스마트홈산업협회장상)
+- [08.14] 내일路 해커톤 2026 대상 (인천국제공항공사 사장상)
+- [08.11] 2026 AI·SW중심대학 디지털 경진대회 AI부문 후원기업상 (팀스파르타)
+- [07.16] 2026 한국디지털콘텐츠학회 하계종합학술대회 대학생논문경진대회 동상
+- [05.17] AI Hack Camp 2026 최우수상 (국립중앙과학관장상)
+
+**2025 수상**
+
+- [02.11] 한신 AI 아트코딩 해커톤 경진대회 최우수상
 
 </details>
 
@@ -88,4 +93,4 @@ Interested in audio source separation and spatial audio.
 모델까지 센싱 시스템을 처음부터 끝까지 만들고, 음원 분리와 공간 음향을 공부하고 있습니다. 2026년에는 와이파이 채널 상태
 정보로 병상 낙상을 알리는 Aitkoo(AI Hack Camp 최우수상), 캐리어 바퀴 소리로 공항철도 혼잡을 예측하는 Drrk(내일路 해커톤
 대상), Matter 자동화 충돌을 막는 GoNoGo(Matter AX Sprint 우수상), 와이파이와 충격음을 결합한 낙상 감지 SafeWave(캡스톤,
-DCS 추계 금상)를 만들었습니다. Drrk와 SafeWave 저장소는 비공개이며, 요청하시면 공유합니다.
+한신 AI·SW 페스티벌 은상)를 만들었습니다. Drrk와 SafeWave 저장소는 비공개이며, 요청하시면 공유합니다.
