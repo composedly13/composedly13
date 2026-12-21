@@ -33,7 +33,7 @@ Interested in audio source separation and spatial audio.
 <td width="50%" valign="top">
 <p align="center"><img src="assets/drrk.png" width="72" height="72" alt="Drrk logo"><br>
 <b><a href="https://github.com/composedly13/Drrk">Drrk</a></b> <code>private</code><br>
-<sub>내일路 Hackathon 2026, Grand Prize</sub></p>
+<sub><img src="assets/blank.png" width="1" height="14" align="absmiddle" alt="">내일路 Hackathon 2026, Grand Prize</sub></p>
 <p>Counts luggage carriers by the rattle of their wheels, picked up by contact microphones, to forecast crowding on Airport Railroad platforms.</p>
 <p><b>My part:</b> team lead; contact-microphone sensing, recording, analysis and the model.</p>
 <p><code>Contact microphone</code> <code>PyTorch</code> <code>Spring Boot</code><br>
@@ -42,7 +42,7 @@ Interested in audio source separation and spatial audio.
 <td width="50%" valign="top">
 <p align="center"><img src="assets/safewave.png" width="72" height="72" alt="SafeWave logo"><br>
 <b><a href="https://github.com/composedly13/SafeWave">SafeWave</a></b> <code>private</code><br>
-<sub>AI·SW Festival 2026 Silver Award, DCS Fall 2026 Gold Award</sub></p>
+<sub>AI·SW Festival 2026 Silver Award, <img src="assets/paper.png" width="14" height="14" align="absmiddle" alt="paper"> DCS Fall 2026 Gold Award</sub></p>
 <p>Fall detection at home that adds an impact-sound score to the Wi-Fi CSI change measured by five ESP32-S3 boards on the walls.</p>
 <p><b>My part:</b> first author of the journal paper; board firmware, CSI recording and analysis.</p>
 <p><code>Wi-Fi CSI</code> <code>ESP32-S3</code> <code>YAMNet</code> <code>Raspberry Pi 5</code><br>
