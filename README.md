@@ -59,24 +59,24 @@ Interested in audio source separation and spatial audio.
 </picture>
 
 <details>
-<summary><b>Awards and papers in full</b></summary>
+<summary><b>수상과 논문 전체 목록</b></summary>
 
-**Awards**
+**수상**
 
-- 2026-12: DCS Fall Conference 2026, student paper competition, **Gold Award** and **Bronze Award** (the first two papers below)
-- 2026-10: AI@Home Matter AX Sprint 2026, **Excellence Award** (한국AI스마트홈산업협회장상), team 딸깍, GoNoGo
-- 2026-08: 내일路 Hackathon 2026 (RAIL x AIR AI Mobility Hackathon), **Grand Prize** (인천국제공항공사 사장상, 한국철도공사 사장상), team 드르륵, Drrk
-- 2026-08: AI·SW-centred University Digital Competition 2026, AI track, **Sponsor Award**, team 토큰강도
-- 2026-07: DCS Summer Conference 2026, student paper competition, **Bronze Award**
-- 2026-05: AI Hack Camp 2026, **Top Excellence Award** (국립중앙과학관장상), team CSI, Aitkoo
-- 2025-02: Hanshin AI Art Coding Hackathon, **Top Excellence Award**
+- 2026.12 한국디지털콘텐츠학회 2026 추계종합학술대회 대학생논문경진대회 금상, 동상 (아래 논문 1, 2)
+- 2026.10 지능형 홈(AI@Home) Matter AX Sprint 2026 우수상(한국AI스마트홈산업협회장상), 팀 딸깍, GoNoGo
+- 2026.08 내일路 해커톤 2026 대상(인천국제공항공사 사장상, 한국철도공사 사장상), 팀 드르륵, Drrk
+- 2026.08 2026 AI·SW중심대학 디지털 경진대회 AI 부문 후원기업상, 팀 토큰강도
+- 2026.07 한국디지털콘텐츠학회 2026 하계종합학술대회 대학생논문경진대회 동상 (아래 논문 4)
+- 2026.05 AI Hack Camp 2026 최우수상(국립중앙과학관장상), 팀 CSI, Aitkoo
+- 2025.02 한신 AI 아트코딩 해커톤 경진대회 최우수상
 
-**Papers** (Korean, conference proceedings)
+**논문** (국내 학술대회 발표논문집)
 
-- T. Kim, J. Roh, M. So, D. Lee, Y. Lee, 「독거 노인 낙상 감지 시스템 구현을 위한 Wi-Fi CSI · 음향 도메인의 멀티모달과 LLM 융합 판단 성능 평가」, DCS Fall Conference 2026, pp. 323–324. Gold Award.
-- T. Kim, Y. Lee, 「ESP32 기반 Wi-Fi CSI의 리플 부호 반전 분석과 대응 비교」, DCS Fall Conference 2026, pp. 546–547. Bronze Award.
-- T. Kim et al., a study of spatial semantic segmentation of sound scenes (DCASE 2026 Task 4), KSSS Fall Conference 2026.
-- M. So, T. Kim, J. Roh, D. Lee, Y. Lee, 「WiFi CSI 및 음향 데이터의 멀티모달 융합을 통한 독거노인 낙상 감지 시스템 설계」, DCS Summer Conference 2026. Bronze Award.
+1. 김태연, 노진산, 소민섭, 이대경, 이양선, 「독거 노인 낙상 감지 시스템 구현을 위한 Wi-Fi CSI · 음향 도메인의 멀티모달과 LLM 융합 판단 성능 평가」, 한국디지털콘텐츠학회 2026 추계종합학술대회, pp. 323–324. 금상.
+2. 김태연, 이양선, 「ESP32 기반 Wi-Fi CSI의 리플 부호 반전 분석과 대응 비교」, 한국디지털콘텐츠학회 2026 추계종합학술대회, pp. 546–547. 동상.
+3. 김태연 외, DCASE 2026 Task 4 소리 장면의 공간 의미론적 분할 탐색 연구, 한국음성학회 2026 가을 학술대회.
+4. 소민섭, 김태연, 노진산, 이대경, 이양선, 「WiFi CSI 및 음향 데이터의 멀티모달 융합을 통한 독거노인 낙상 감지 시스템 설계」, 한국디지털콘텐츠학회 2026 하계종합학술대회. 동상.
 
 </details>
 
