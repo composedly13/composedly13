@@ -50,15 +50,16 @@ Interested in audio source separation and spatial audio.
 </td>
 </tr>
 <tr>
-<td colspan="2" valign="top">
+<td width="50%" valign="top">
 <p align="center"><img src="assets/banjak.png" width="72" height="72" alt="Banjak logo"><br>
 <b><a href="https://github.com/composedly13/Banjak">Banjak</a></b><br>
 <sub>AIoT Design and Applications, course project (solo)</sub></p>
-<p>Turns fire, gas, door and loud-sound alarms into light and screens in every room for people who cannot hear them. A Raspberry Pi reads sound, gas, flame and motion, and a 7-class model tells a knock from talk by the shape of the loudness.</p>
-<p><b>My part:</b> built alone; sensor client in C, multi-process server, sound model and the alert devices.</p>
+<p>Shows fire, gas, visitor and loud-sound alarms as light and screens in every room. A 7-class model tells a knock from talk by its loudness.</p>
+<p><b>My part:</b> solo; sensor client in C, multi-process server, sound model and the alert devices.</p>
 <p><code>Raspberry Pi 3</code> <code>ESP32-S3</code> <code>C</code> <code>Python</code><br>
-<sub>Public: server, sensor client, firmware, model and the recorded clips.</sub></p>
+<sub>Public: code, firmware, model and the recorded clips.</sub></p>
 </td>
+<td width="50%"></td>
 </tr>
 </table>
 
