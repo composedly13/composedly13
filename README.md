@@ -69,6 +69,19 @@ Interested in audio source separation and spatial audio.
 <sub>Public: code, skill dictionary and results; no news text or postings.</sub></p>
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+<p align="center"><img src="assets/coinflip.png" width="72" height="72" alt="Coinflip logo"><br>
+<b><a href="https://github.com/composedly13/Coinflip">Coinflip</a></b> <code>private</code><br>
+<sub>DCS Fall 2026, Bronze Award (with Yangsun Lee)</sub></p>
+<p>Shows that the ripple in ESP32 Wi-Fi CSI from a two-antenna router flips its sign at random, like a coin, and compares two ways to handle it.</p>
+<p><b>My part:</b> first author; board firmware, recording, analysis and the paper.</p>
+<p><code>Wi-Fi CSI</code> <code>ESP32-S3</code> <code>ESP-IDF</code> <code>NumPy</code><br>
+<sub>Private: the code and the recordings are shared on request.</sub></p>
+</td>
+<td width="50%" valign="top">
+</td>
+</tr>
 </table>
 
 ## 2026
@@ -88,4 +101,5 @@ Interested in audio source separation and spatial audio.
 정보로 병상 낙상을 알리는 Aitkoo(AI Hack Camp 최우수상), 캐리어 바퀴 소리로 공항철도 혼잡을 예측하는 Drrk(내일路 해커톤
 대상), Matter 자동화 충돌을 막는 GoNoGo(Matter AX Sprint 우수상), 와이파이와 충격음을 결합한 낙상 감지 SafeWave(캡스톤,
 한신 AI·SW 페스티벌 은상)를 만들었고, 수업 과제로 소리를 빛과 화면으로 알려 주는 Banjak(반짝)을 혼자
-만들고, 채용 뉴스와 실제 공고의 요구 역량을 비교한 Another를 팀으로 만들었습니다. Drrk와 SafeWave 저장소는 비공개이며, 요청하시면 공유합니다.
+만들고, 채용 뉴스와 실제 공고의 요구 역량을 비교한 Another를 팀으로 만들었습니다. 와이파이 CSI 리플의 부호가 동전처럼 무작위로
+뒤집힌다는 것을 보인 Coinflip은 DCS 추계 동상 논문의 저장소입니다. Drrk, SafeWave, Coinflip 저장소는 비공개이며, 요청하시면 공유합니다.
