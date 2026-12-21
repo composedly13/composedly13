@@ -33,7 +33,7 @@ Interested in audio source separation and spatial audio.
 <td width="50%" valign="top">
 <p align="center"><img src="assets/drrk.png" width="72" height="72" alt="Drrk logo"><br>
 <b><a href="https://github.com/composedly13/Drrk">Drrk</a></b> <code>private</code><br>
-<sub><img src="assets/badge-grand.png" width="14" height="14" align="absmiddle" alt="Grand Prize, 2026" title="Grand Prize, 2026"> 내일路 Hackathon</sub></p>
+<sub><img src="assets/badge-grand.png" width="14" height="14" align="absmiddle" alt="Grand Prize, 2026" title="Grand Prize, 2026"> RAIL x AIR Hackathon</sub></p>
 <p>Counts luggage carriers by the rattle of their wheels, picked up by contact microphones, to forecast crowding on Airport Railroad platforms.</p>
 <p><b>My part:</b> team lead; contact-microphone sensing, recording, analysis and the model.</p>
 <p><code>Contact microphone</code> <code>PyTorch</code> <code>Spring Boot</code><br>
