@@ -73,7 +73,7 @@ Interested in audio source separation and spatial audio.
 <td width="50%" valign="top">
 <p align="center"><img src="assets/coinflip.png" width="72" height="72" alt="Coinflip logo"><br>
 <b><a href="https://github.com/composedly13/Coinflip">Coinflip</a></b> <code>private</code><br>
-<sub>DCS Fall 2026, Bronze Award (with Yangsun Lee)</sub></p>
+<sub><img src="assets/paper.png" width="14" height="14" align="absmiddle" alt="paper"> DCS Fall 2026, Bronze Award (with Yangsun Lee)</sub></p>
 <p>Shows that the ripple in ESP32 Wi-Fi CSI from a two-antenna router flips its sign at random, like a coin, and compares two ways to handle it.</p>
 <p><b>My part:</b> first author; board firmware, recording, analysis and the paper.</p>
 <p><code>Wi-Fi CSI</code> <code>ESP32-S3</code> <code>ESP-IDF</code> <code>NumPy</code><br>
@@ -87,8 +87,8 @@ Interested in audio source separation and spatial audio.
 ## 2026
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/timeline-2026b-dark.png">
-  <img src="assets/timeline-2026b-light.png" alt="2026 timeline: five competition awards and four conference papers">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/timeline-2026c-dark.png">
+  <img src="assets/timeline-2026c-light.png" alt="2026 timeline: five competition awards and four conference papers">
 </picture>
 
 
