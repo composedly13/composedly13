@@ -14,19 +14,19 @@ Interested in audio source separation and spatial audio.
 <p align="center"><img src="assets/gonogo.png" width="72" height="72" alt="GoNoGo logo"><br>
 <b><a href="https://github.com/composedly13/GoNoGo">GoNoGo</a></b><br>
 <sub>AI@Home Matter AX Sprint 2026, Excellence Award</sub></p>
-<p>Stops Matter home automations from fighting over the same light. Each command is traced to its controller on the
-ESP32-S3, and a 561-parameter model on the nRF54LM20B NPU scores the risk of a repeat.</p>
-<p><b>My part:</b> team lead; ESP32-S3 firmware for the Matter light, command-source tracing and the sensor nodes.</p>
-<code>Matter</code> <code>ESP32-S3</code> <code>nRF54LM20B</code> <code>Raspberry Pi 5</code>
+<p>Keeps Matter automations from fighting over one light. Each command is traced to its controller, and an NPU model scores the risk of a repeat.</p>
+<p><b>My part:</b> team lead; Matter light firmware, command-source tracing and the sensor nodes.</p>
+<p><code>Matter</code> <code>ESP32-S3</code> <code>nRF54LM20B</code> <code>Raspberry Pi 5</code><br>
+<sub>Public: firmware, hub, model and hardware test records.</sub></p>
 </td>
 <td width="50%" valign="top">
 <p align="center"><img src="assets/aitkoo.png" width="72" height="72" alt="Aitkoo logo"><br>
 <b><a href="https://github.com/composedly13/Aitkoo">Aitkoo</a></b><br>
 <sub>AI Hack Camp 2026, Top Excellence Award</sub></p>
-<p>Camera-free fall alerts for hospital beds. The Wi-Fi channel state information (CSI) around the bed tells lying
-still, moving and falling apart.</p>
+<p>Camera-free fall alerts for hospital beds. The Wi-Fi channel state information (CSI) around the bed tells lying, moving and falling apart.</p>
 <p><b>My part:</b> team lead; CSI collection, firmware, model architecture and fall data analysis.</p>
-<code>Wi-Fi CSI</code> <code>ESP32-S3</code> <code>TFLite</code> <code>Raspberry Pi 5</code>
+<p><code>Wi-Fi CSI</code> <code>ESP32-S3</code> <code>TFLite</code> <code>Raspberry Pi 5</code><br>
+<sub>Public: firmware, model, service and evaluation code.</sub></p>
 </td>
 </tr>
 <tr>
@@ -34,21 +34,19 @@ still, moving and falling apart.</p>
 <p align="center"><img src="assets/drrk.png" width="72" height="72" alt="Drrk logo"><br>
 <b><a href="https://github.com/composedly13/Drrk">Drrk</a></b> <code>private</code><br>
 <sub>내일路 Hackathon 2026, Grand Prize</sub></p>
-<p>Counts luggage carriers by the rattle of their wheels, picked up by contact microphones on the floor, to forecast
-crowding on Airport Railroad platforms.</p>
-<p><b>My part:</b> team lead; contact-microphone sensing, recording, signal analysis and the counting model.</p>
-<code>Contact microphone</code> <code>PyTorch</code> <code>Spring Boot</code>
-<p><sub>Private repository: the code and the dataset are shared on request.</sub></p>
+<p>Counts luggage carriers by the rattle of their wheels, picked up by contact microphones, to forecast crowding on Airport Railroad platforms.</p>
+<p><b>My part:</b> team lead; contact-microphone sensing, recording, analysis and the model.</p>
+<p><code>Contact microphone</code> <code>PyTorch</code> <code>Spring Boot</code><br>
+<sub>Private: the code and the dataset are shared on request.</sub></p>
 </td>
 <td width="50%" valign="top">
 <p align="center"><img src="assets/safewave.png" width="72" height="72" alt="SafeWave logo"><br>
 <b><a href="https://github.com/composedly13/SafeWave">SafeWave</a></b> <code>private</code><br>
 <sub>Capstone design, DCS Fall 2026 Gold Award</sub></p>
-<p>Fall detection at home that adds an impact-sound score to the Wi-Fi CSI change measured by five ESP32-S3
-boards.</p>
-<p><b>My part:</b> first author of the journal paper; on-board firmware, CSI recording and analysis.</p>
-<code>Wi-Fi CSI</code> <code>ESP32-S3</code> <code>YAMNet</code> <code>Raspberry Pi 5</code>
-<p><sub>Private repository: opens when the journal paper is published.</sub></p>
+<p>Fall detection at home that adds an impact-sound score to the Wi-Fi CSI change measured by five ESP32-S3 boards on the walls.</p>
+<p><b>My part:</b> first author of the journal paper; board firmware, CSI recording and analysis.</p>
+<p><code>Wi-Fi CSI</code> <code>ESP32-S3</code> <code>YAMNet</code> <code>Raspberry Pi 5</code><br>
+<sub>Private until the journal paper is published.</sub></p>
 </td>
 </tr>
 </table>
