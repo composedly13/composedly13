@@ -49,6 +49,17 @@ Interested in audio source separation and spatial audio.
 <sub>Private until the journal paper is published.</sub></p>
 </td>
 </tr>
+<tr>
+<td colspan="2" valign="top">
+<p align="center"><img src="assets/banjak.png" width="72" height="72" alt="Banjak logo"><br>
+<b><a href="https://github.com/composedly13/Banjak">Banjak</a></b><br>
+<sub>AIoT Design and Applications, course project (solo)</sub></p>
+<p>Turns fire, gas, door and loud-sound alarms into light and screens in every room for people who cannot hear them. A Raspberry Pi reads sound, gas, flame and motion, and a 7-class model tells a knock from talk by the shape of the loudness.</p>
+<p><b>My part:</b> built alone; sensor client in C, multi-process server, sound model and the alert devices.</p>
+<p><code>Raspberry Pi 3</code> <code>ESP32-S3</code> <code>C</code> <code>Python</code><br>
+<sub>Public: server, sensor client, firmware, model and the recorded clips.</sub></p>
+</td>
+</tr>
 </table>
 
 ## 2026
@@ -67,4 +78,5 @@ Interested in audio source separation and spatial audio.
 모델까지 센싱 시스템을 처음부터 끝까지 만들고, 음원 분리와 공간 음향을 공부하고 있습니다. 2026년에는 와이파이 채널 상태
 정보로 병상 낙상을 알리는 Aitkoo(AI Hack Camp 최우수상), 캐리어 바퀴 소리로 공항철도 혼잡을 예측하는 Drrk(내일路 해커톤
 대상), Matter 자동화 충돌을 막는 GoNoGo(Matter AX Sprint 우수상), 와이파이와 충격음을 결합한 낙상 감지 SafeWave(캡스톤,
-한신 AI·SW 페스티벌 은상)를 만들었습니다. Drrk와 SafeWave 저장소는 비공개이며, 요청하시면 공유합니다.
+한신 AI·SW 페스티벌 은상)를 만들었고, 수업 과제로 소리를 빛과 화면으로 알려 주는 Banjak(반짝)을 혼자
+만들었습니다. Drrk와 SafeWave 저장소는 비공개이며, 요청하시면 공유합니다.
