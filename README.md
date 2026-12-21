@@ -42,7 +42,7 @@ Interested in audio source separation and spatial audio.
 <td width="50%" valign="top">
 <p align="center"><img src="assets/safewave.png" width="72" height="72" alt="SafeWave logo"><br>
 <b><a href="https://github.com/composedly13/SafeWave">SafeWave</a></b> <code>private</code><br>
-<sub><img src="assets/badge-silver.png" width="14" height="14" align="absmiddle" alt="silver"> AI·SW Festival 2026 Silver, <img src="assets/badge-gold.png" width="14" height="14" align="absmiddle" alt="gold"><img src="assets/paper.png" width="14" height="14" align="absmiddle" alt="paper"> DCS Fall 2026 Gold</sub></p>
+<sub><img src="assets/badge-silver-trophy.png" width="14" height="14" align="absmiddle" alt="silver-trophy"> AI·SW Festival 2026 Silver, <img src="assets/badge-gold.png" width="14" height="14" align="absmiddle" alt="gold"><img src="assets/paper.png" width="14" height="14" align="absmiddle" alt="paper"> DCS Fall Gold, <img src="assets/badge-bronze.png" width="14" height="14" align="absmiddle" alt="bronze"><img src="assets/paper.png" width="14" height="14" align="absmiddle" alt="paper"> DCS Summer Bronze</sub></p>
 <p>Fall detection at home that adds an impact-sound score to the Wi-Fi CSI change measured by five ESP32-S3 boards on the walls.</p>
 <p><b>My part:</b> first author of the journal paper; board firmware, CSI recording and analysis.</p>
 <p><code>Wi-Fi CSI</code> <code>ESP32-S3</code> <code>YAMNet</code> <code>Raspberry Pi 5</code><br>
@@ -87,8 +87,8 @@ Interested in audio source separation and spatial audio.
 ## 2026
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/timeline-2026d-dark.png">
-  <img src="assets/timeline-2026d-light.png" alt="2026 timeline: five competition awards and four conference papers">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/timeline-2026e-dark.png">
+  <img src="assets/timeline-2026e-light.png" alt="2026 timeline: five competition awards and four conference papers">
 </picture>
 
 
