@@ -59,7 +59,15 @@ Interested in audio source separation and spatial audio.
 <p><code>Raspberry Pi 3</code> <code>ESP32-S3</code> <code>C</code> <code>Python</code><br>
 <sub>Public: code, firmware, model and the recorded clips.</sub></p>
 </td>
-<td width="50%"></td>
+<td width="50%" valign="top">
+<p align="center"><img src="assets/another.png" width="72" height="72" alt="Another logo"><br>
+<b><a href="https://github.com/composedly13/Another">Another</a></b><br>
+<sub>Text Mining course project, team of four</sub></p>
+<p>Puts 56,963 Korean hiring news articles against 3,274 job postings with one skill dictionary. The news says AI; the postings ask for the stack.</p>
+<p><b>My part:</b> repository and pipeline, the news-against-postings analysis and the report.</p>
+<p><code>Text mining</code> <code>KoNLPy</code> <code>BERTopic</code> <code>scikit-learn</code><br>
+<sub>Public: code, skill dictionary and results; no news text or postings.</sub></p>
+</td>
 </tr>
 </table>
 
@@ -80,4 +88,4 @@ Interested in audio source separation and spatial audio.
 정보로 병상 낙상을 알리는 Aitkoo(AI Hack Camp 최우수상), 캐리어 바퀴 소리로 공항철도 혼잡을 예측하는 Drrk(내일路 해커톤
 대상), Matter 자동화 충돌을 막는 GoNoGo(Matter AX Sprint 우수상), 와이파이와 충격음을 결합한 낙상 감지 SafeWave(캡스톤,
 한신 AI·SW 페스티벌 은상)를 만들었고, 수업 과제로 소리를 빛과 화면으로 알려 주는 Banjak(반짝)을 혼자
-만들었습니다. Drrk와 SafeWave 저장소는 비공개이며, 요청하시면 공유합니다.
+만들고, 채용 뉴스와 실제 공고의 요구 역량을 비교한 Another를 팀으로 만들었습니다. Drrk와 SafeWave 저장소는 비공개이며, 요청하시면 공유합니다.
