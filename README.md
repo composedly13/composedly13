@@ -87,8 +87,8 @@ Interested in audio source separation and spatial audio.
 ## 2026
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/timeline-2026-dark.png">
-  <img src="assets/timeline-2026-light.png" alt="2026 timeline: five competition awards and four conference papers">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/timeline-2026b-dark.png">
+  <img src="assets/timeline-2026b-light.png" alt="2026 timeline: five competition awards and four conference papers">
 </picture>
 
 
