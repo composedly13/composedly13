@@ -86,7 +86,7 @@ Interested in audio source separation and spatial audio.
 <p>Predicts which of 14 tools an AI coding agent calls next, within 1 GB and 10 minutes: a distilled 0.5B model with int8 and int4 weights.</p>
 <p><b>My part:</b> Qwen3-0.6B distillation (public score 0.7779 to 0.7882), slides and poster.</p>
 <p><code>PyTorch</code> <code>Transformers</code> <code>Distillation</code> <code>INT4</code><br>
-<sub>9th of 269 teams. Private: my experiments. Public: <a href="https://github.com/jinsan02/2026-ai-sw-digital-competition-ai-track">team code</a>.</sub></p>
+<sub>9th of 269 teams. Private: my experiments and their results.</sub></p>
 </td>
 </tr>
 </table>
