@@ -43,9 +43,9 @@ Code on request.</p>
 <p align="center"><img src="assets/safewave.png" width="72" height="72" alt="SafeWave logo"><br>
 <b><a href="https://github.com/composedly13/Showcase/blob/main/safewave/README.md">SafeWave</a></b><br>
 <img src="assets/badge-silver-trophy.png" width="14" height="14" align="absmiddle" alt="Silver Award, 2026" title="Silver Award, 2026"> AI·SW Festival, <img src="assets/badge-gold.png" width="14" height="14" align="absmiddle" alt="Gold Award, 2026" title="Gold Award, 2026"><img src="assets/paper.png" width="14" height="14" align="absmiddle" alt="paper"> DCS Fall, <img src="assets/badge-bronze.png" width="14" height="14" align="absmiddle" alt="Bronze Award, 2026" title="Bronze Award, 2026"><img src="assets/paper.png" width="14" height="14" align="absmiddle" alt="paper"> DCS Summer</p>
-<p>Fall detection at home that adds an impact-sound score to the Wi-Fi CSI change measured by five ESP32-S3 boards on the walls.</p>
-<p><b>My part:</b> first author of the journal paper; board firmware, CSI recording and analysis.</p>
-<p><code>Wi-Fi CSI</code> <code>ESP32-S3</code> <code>YAMNet</code> <code>Raspberry Pi 5</code><br>
+<p>Notices a fall at home without a camera. Five boards sense Wi-Fi changes, a microphone hears the impact and a language model judges.</p>
+<p><b>My part:</b> first author of the DCS Fall paper; board firmware, Wi-Fi recording and the fall model.</p>
+<p><code>Wi-Fi CSI</code> <code>ESP32-S3</code> <code>Raspberry Pi 5</code> <code>LLM</code><br>
 Code after the journal paper.</p>
 </td>
 </tr>
@@ -83,9 +83,9 @@ Code on request.</p>
 <p align="center"><img src="assets/tokengangdo.png" width="72" height="72" alt="TokenRobber logo"><br>
 <b><a href="https://github.com/composedly13/Showcase/blob/main/tokenrobber/README.md">TokenRobber</a></b><br>
 <img src="assets/badge-special.png" width="14" height="14" align="absmiddle" alt="Sponsor Award, 2026" title="Sponsor Award, 2026"> AI·SW Digital Competition</p>
-<p>Predicts which of 14 tools an AI coding agent calls next, within 1 GB and 10 minutes: a distilled 0.5B model with int8 and int4 weights.</p>
+<p>Predicts which of 14 actions an AI coding agent takes next, within 1 GB and 10 minutes. A small model learns from larger ones.</p>
 <p><b>My part:</b> Qwen3-0.6B distillation (public score 0.7779 to 0.7882), slides and poster.</p>
-<p><code>PyTorch</code> <code>Transformers</code> <code>Distillation</code> <code>INT4</code><br>
+<p><code>PyTorch</code> <code>Transformers</code> <code>Distillation</code> <code>Qwen3</code><br>
 9th of 269 teams. Code private.</p>
 </td>
 </tr>
@@ -106,7 +106,7 @@ Code on request.</p>
 한신대학교 신호 증강 지능 연구실(SAI Lab) 학부연구생입니다. 보드 펌웨어부터 데이터 수집, 신호 분석,
 모델까지 센싱 시스템을 처음부터 끝까지 만들고, 음원 분리와 공간 음향을 공부하고 있습니다. 2026년에는 와이파이 채널 상태
 정보로 병상 낙상을 알리는 Aitkoo(AI Hack Camp 최우수상), 캐리어 바퀴 소리로 공항철도 혼잡을 예측하는 Drrk(내일路 해커톤
-대상), Matter 자동화 충돌을 막는 GoNoGo(Matter AX Sprint 우수상), 와이파이와 충격음을 결합한 낙상 감지 SafeWave(캡스톤,
+대상), Matter 자동화 충돌을 막는 GoNoGo(Matter AX Sprint 우수상), 와이파이와 소리로 집 안의 낙상을 알아차리는 SafeWave(캡스톤,
 한신 AI·SW 페스티벌 은상)를 만들었고, 수업 과제로 소리를 빛과 화면으로 알려 주는 Banjak(반짝)을 혼자
 만들고, 채용 뉴스와 실제 공고의 요구 역량을 비교한 Another를 팀으로 만들었습니다. 와이파이 CSI 리플의 부호가 동전처럼 무작위로
 뒤집힌다는 것을 보인 Coinflip은 DCS 추계 동상 논문의 저장소입니다. 팀 토큰강도(TokenRobber)로 AI·SW중심대학 디지털 경진대회에서
