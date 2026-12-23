@@ -81,12 +81,12 @@ Interested in audio source separation and spatial audio.
 </td>
 <td width="50%" valign="top">
 <p align="center"><img src="assets/tokengangdo.png" width="72" height="72" alt="Token Robber logo"><br>
-<b><a href="https://github.com/jinsan02/2026-ai-sw-digital-competition-ai-track">Token Robber</a></b><br>
+<b><a href="https://github.com/composedly13/Token-Robber">Token Robber</a></b> <code>private</code><br>
 <sub><img src="assets/badge-special.png" width="14" height="14" align="absmiddle" alt="Sponsor Award, 2026" title="Sponsor Award, 2026"> AI·SW Digital Competition</sub></p>
 <p>Predicts which of 14 tools an AI coding agent calls next, within 1 GB and 10 minutes: a distilled 0.5B model with int8 and int4 weights.</p>
 <p><b>My part:</b> Qwen3-0.6B distillation (public score 0.7779 to 0.7882), slides and poster.</p>
 <p><code>PyTorch</code> <code>Transformers</code> <code>Distillation</code> <code>INT4</code><br>
-<sub>9th of 269 teams. Team code is public; <a href="https://github.com/composedly13/Token-Robber">my experiments</a> are private.</sub></p>
+<sub>9th of 269 teams. Private: my experiments. Public: <a href="https://github.com/jinsan02/2026-ai-sw-digital-competition-ai-track">team code</a>.</sub></p>
 </td>
 </tr>
 </table>
