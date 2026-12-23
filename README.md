@@ -84,9 +84,9 @@ Interested in audio source separation and spatial audio.
 <b><a href="https://github.com/jinsan02/2026-ai-sw-digital-competition-ai-track">Token Robber</a></b><br>
 <sub><img src="assets/badge-special.png" width="14" height="14" align="absmiddle" alt="Sponsor Award, 2026" title="Sponsor Award, 2026"> AI·SW Digital Competition</sub></p>
 <p>Predicts which of 14 tools an AI coding agent calls next, within 1 GB and 10 minutes: a distilled 0.5B model with int8 and int4 weights.</p>
-<p><b>My part:</b> team member; the presentation slides and the poster.</p>
+<p><b>My part:</b> Qwen3-0.6B distillation (public score 0.7779 to 0.7882), slides and poster.</p>
 <p><code>PyTorch</code> <code>Transformers</code> <code>Distillation</code> <code>INT4</code><br>
-<sub>9th of 269 teams. The code is in the team lead's repository.</sub></p>
+<sub>9th of 269 teams. Team code is public; <a href="https://github.com/composedly13/Token-Robber">my experiments</a> are private.</sub></p>
 </td>
 </tr>
 </table>
@@ -110,4 +110,4 @@ Interested in audio source separation and spatial audio.
 한신 AI·SW 페스티벌 은상)를 만들었고, 수업 과제로 소리를 빛과 화면으로 알려 주는 Banjak(반짝)을 혼자
 만들고, 채용 뉴스와 실제 공고의 요구 역량을 비교한 Another를 팀으로 만들었습니다. 와이파이 CSI 리플의 부호가 동전처럼 무작위로
 뒤집힌다는 것을 보인 Coinflip은 DCS 추계 동상 논문의 저장소입니다. 팀 토큰강도(Token Robber)로 AI·SW중심대학 디지털 경진대회에서
-후원기업상을 받았습니다. Drrk, SafeWave, Coinflip 저장소는 비공개이며, 요청하시면 공유합니다.
+후원기업상을 받았고, 큰 모델의 판단을 작은 Qwen 모델에 옮기는 지식 증류 실험을 맡았습니다. Drrk, SafeWave, Coinflip 저장소는 비공개이며, 요청하시면 공유합니다.
