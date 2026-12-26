@@ -60,7 +60,7 @@ With the two-antenna router studied, the ripple in ESP32 Wi-Fi CSI flips its sig
 <tr>
 <td width="66"><a href="https://github.com/composedly13/Showcase/blob/main/safewave/README.md"><img src="assets/safewave.png" width="40" height="40" alt="SafeWave logo"></a></td>
 <td><b><a href="https://github.com/composedly13/Showcase/blob/main/safewave/README.md">SafeWave</a></b><br>Notices a fall by Wi-Fi and sound</td>
-<td>Team member<br>Firmware, CSI, model</td>
+<td>Team lead<br>Firmware, CSI, model</td>
 <td>Gold <img src="assets/badge-gold.png" width="14" height="14" align="absmiddle" alt=""> Silver <img src="assets/badge-silver-trophy.png" width="14" height="14" align="absmiddle" alt=""> Bronze <img src="assets/badge-bronze.png" width="14" height="14" align="absmiddle" alt=""><br>DCS Fall, AI·SW Festival, DCS Summer</td>
 </tr>
 <tr>
