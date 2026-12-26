@@ -64,6 +64,12 @@ With the two-antenna router studied, the ripple in ESP32 Wi-Fi CSI flips its sig
 <td>Silver Award <img src="assets/badge-silver-trophy.png" width="14" height="14" align="absmiddle" alt=""><br>AI·SW Festival</td>
 </tr>
 <tr>
+<td width="66"><a href="https://github.com/composedly13/Showcase/blob/main/coinflip/README.md"><img src="assets/coinflip.png" width="40" height="40" alt="Coinflip logo"></a></td>
+<td><b><a href="https://github.com/composedly13/Showcase/blob/main/coinflip/README.md">Coinflip</a></b><br>Shows the CSI ripple flips like a coin</td>
+<td>First author<br>Firmware, data, analysis</td>
+<td>Bronze Award <img src="assets/badge-bronze.png" width="14" height="14" align="absmiddle" alt=""><br>DCS Fall</td>
+</tr>
+<tr>
 <td width="66"><a href="https://github.com/composedly13/Showcase/blob/main/tokenrobber/README.md"><img src="assets/tokengangdo.png" width="40" height="40" alt="TokenRobber logo"></a></td>
 <td><b><a href="https://github.com/composedly13/Showcase/blob/main/tokenrobber/README.md">TokenRobber</a></b><br>Predicts a coding agent's next action</td>
 <td>Team member<br>Qwen3-0.6B distillation</td>
