@@ -38,7 +38,7 @@ With the two-antenna router studied, the ripple in ESP32 Wi-Fi CSI flips its sig
 ## Projects
 
 <table>
-<tr><th width="66"></th><th align="left" width="360">Project</th><th align="left" width="200">My part</th><th align="left" width="220">2026</th></tr>
+<tr><th width="66"></th><th align="left" width="300">Project</th><th align="left" width="190">My part</th><th align="left" width="290">Award</th></tr>
 <tr>
 <td width="66"><a href="https://github.com/composedly13/Showcase/blob/main/drrk/README.md"><img src="assets/drrk.png" width="40" height="40" alt="Drrk logo"></a></td>
 <td><b><a href="https://github.com/composedly13/Showcase/blob/main/drrk/README.md">Drrk</a></b><br>Forecasts crowding from luggage rattle</td>
@@ -61,7 +61,7 @@ With the two-antenna router studied, the ripple in ESP32 Wi-Fi CSI flips its sig
 <td width="66"><a href="https://github.com/composedly13/Showcase/blob/main/safewave/README.md"><img src="assets/safewave.png" width="40" height="40" alt="SafeWave logo"></a></td>
 <td><b><a href="https://github.com/composedly13/Showcase/blob/main/safewave/README.md">SafeWave</a></b><br>Notices a fall by Wi-Fi and sound</td>
 <td>Team member<br>Firmware, CSI, model</td>
-<td>Silver Award <img src="assets/badge-silver-trophy.png" width="14" height="14" align="absmiddle" alt=""><br>AI·SW Festival</td>
+<td>Gold <img src="assets/badge-gold.png" width="14" height="14" align="absmiddle" alt=""> Silver <img src="assets/badge-silver-trophy.png" width="14" height="14" align="absmiddle" alt=""> Bronze <img src="assets/badge-bronze.png" width="14" height="14" align="absmiddle" alt=""><br>DCS Fall, AI·SW Festival, DCS Summer</td>
 </tr>
 <tr>
 <td width="66"><a href="https://github.com/composedly13/Showcase/blob/main/coinflip/README.md"><img src="assets/coinflip.png" width="40" height="40" alt="Coinflip logo"></a></td>
@@ -78,14 +78,14 @@ With the two-antenna router studied, the ripple in ESP32 Wi-Fi CSI flips its sig
 <tr>
 <td width="66"><a href="https://github.com/composedly13/Banjak"><img src="assets/banjak.png" width="40" height="40" alt="Banjak logo"></a></td>
 <td><b><a href="https://github.com/composedly13/Banjak">Banjak</a></b><br>Turns alarms and knocks into light</td>
-<td>Solo<br>Firmware, server, model</td>
-<td>Course project<br>AIoT Design</td>
+<td>Solo (course)<br>Firmware, server, model</td>
+<td>-</td>
 </tr>
 <tr>
 <td width="66"><a href="https://github.com/composedly13/Another"><img src="assets/another.png" width="40" height="40" alt="Another logo"></a></td>
 <td><b><a href="https://github.com/composedly13/Another">Another</a></b><br>Compares hiring news with job ads</td>
-<td>Team member<br>Pipeline, analysis, report</td>
-<td>Course project<br>Text Mining</td>
+<td>Team member (course)<br>Pipeline, analysis, report</td>
+<td>-</td>
 </tr>
 </table>
 
