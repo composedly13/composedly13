@@ -1,113 +1,51 @@
 # Taeyoun Kim (김태연)
 
 Undergraduate researcher at the **Signal Augmented Intelligence Lab (SAI Lab)**, Hanshin University.
-I build sensing systems from end to end: firmware on the board, data collection, signal analysis and the model.
+I find and correct signal errors in low-cost Wi-Fi sensing, and build sensing systems from board firmware to the model.
 Interested in audio source separation and spatial audio.
 
-[composedly13@hs.ac.kr](mailto:composedly13@hs.ac.kr) | [Hugging Face](https://huggingface.co/TaeyounKim)
+[Email](mailto:composedly13@hs.ac.kr) | [ORCID](https://orcid.org/0009-0003-3921-6386) | [Hugging Face](https://huggingface.co/TaeyounKim)
 
-## Projects
+## Research
 
 <table>
 <tr>
-<td width="50%" valign="top">
-<p align="center"><img src="assets/gonogo.png" width="72" height="72" alt="GoNoGo logo"><br>
-<b><a href="https://github.com/composedly13/GoNoGo">GoNoGo</a></b><br>
-<img src="assets/badge-excellence.png" width="14" height="14" align="absmiddle" alt="Excellence Award, 2026" title="Excellence Award, 2026"> AI@Home Matter AX Sprint</p>
-<p>Keeps Matter automations from fighting over one light. Each command is traced to its controller, and an NPU model scores the risk of a repeat.</p>
-<p><b>My part:</b> team lead; Matter light firmware, command-source tracing and the sensor nodes.</p>
-<p><code>Matter</code> <code>ESP32-S3</code> <code>nRF54LM20B</code> <code>Raspberry Pi 5</code><br>
-Public code and test records.</p>
-</td>
-<td width="50%" valign="top">
-<p align="center"><img src="assets/aitkoo.png" width="72" height="72" alt="Aitkoo logo"><br>
-<b><a href="https://github.com/composedly13/Aitkoo">Aitkoo</a></b><br>
-<img src="assets/badge-top.png" width="14" height="14" align="absmiddle" alt="Top Excellence Award, 2026" title="Top Excellence Award, 2026"> AI Hack Camp</p>
-<p>Camera-free fall alerts for hospital beds. The Wi-Fi channel state information (CSI) around the bed tells lying, moving and falling apart.</p>
-<p><b>My part:</b> team lead; CSI collection, firmware, model architecture and fall data analysis.</p>
-<p><code>Wi-Fi CSI</code> <code>ESP32-S3</code> <code>TFLite</code> <code>Raspberry Pi 5</code><br>
-Public code and model.</p>
-</td>
+<td width="38%" valign="top"><a href="https://github.com/composedly13/ESP32-CSI-TimingPitfalls"><img src="assets/fig-timingpitfalls.png" width="100%" alt="Clock steps of two boards in one recording"></a></td>
+<td valign="top"><b>Silent SNTP Clock Steps and Spurious Inter-Node Correlation from Zero-Filled Gaps in Multi-Node ESP32 Wi-Fi Channel State Information</b><br>
+<sub>Taeyoun Kim. Preprint, 2026.</sub><br><br>
+Board clocks set over the network jumped by <b>4 to 101 ms</b> in the middle of a recording while the usual quality check still read 99.8% or more. Filling empty slots with zeros also makes the boards of an empty room look correlated (up to 0.306).<br><br>
+<a href="https://github.com/composedly13/ESP32-CSI-TimingPitfalls">Code</a> | <a href="https://doi.org/10.57967/hf/12806">Data</a> | <a href="https://doi.org/10.5281/zenodo.25635325">Code DOI</a></td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-<p align="center"><img src="assets/drrk.png" width="72" height="72" alt="Drrk logo"><br>
-<b><a href="https://github.com/composedly13/Showcase/blob/main/drrk/README.md">Drrk</a></b><br>
-<img src="assets/badge-grand.png" width="14" height="14" align="absmiddle" alt="Grand Prize, 2026" title="Grand Prize, 2026"> RAIL x AIR Hackathon</p>
-<p>Counts luggage carriers by the rattle of their wheels, picked up by contact microphones, to forecast crowding on Airport Railroad platforms.</p>
-<p><b>My part:</b> team lead; contact-microphone sensing, recording, analysis and the model.</p>
-<p><code>Contact microphone</code> <code>PyTorch</code> <code>Spring Boot</code><br>
-Code on request.</p>
-</td>
-<td width="50%" valign="top">
-<p align="center"><img src="assets/safewave.png" width="72" height="72" alt="SafeWave logo"><br>
-<b><a href="https://github.com/composedly13/Showcase/blob/main/safewave/README.md">SafeWave</a></b><br>
-<img src="assets/badge-silver-trophy.png" width="14" height="14" align="absmiddle" alt="Silver Award, 2026" title="Silver Award, 2026"> AI·SW Festival, <img src="assets/badge-gold.png" width="14" height="14" align="absmiddle" alt="Gold Award, 2026" title="Gold Award, 2026"><img src="assets/paper.png" width="14" height="14" align="absmiddle" alt="paper"> DCS Fall, <img src="assets/badge-bronze.png" width="14" height="14" align="absmiddle" alt="Bronze Award, 2026" title="Bronze Award, 2026"><img src="assets/paper.png" width="14" height="14" align="absmiddle" alt="paper"> DCS Summer</p>
-<p>Notices a fall at home without a camera. Five boards sense Wi-Fi changes, a microphone hears the impact and a language model judges.</p>
-<p><b>My part:</b> first author of the DCS Fall paper; board firmware, Wi-Fi recording and the fall model.</p>
-<p><code>Wi-Fi CSI</code> <code>ESP32-S3</code> <code>Raspberry Pi 5</code> <code>LLM</code><br>
-Code after the journal paper.</p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<p align="center"><img src="assets/banjak.png" width="72" height="72" alt="Banjak logo"><br>
-<b><a href="https://github.com/composedly13/Banjak">Banjak</a></b><br>
-AIoT Design and Applications, course project (solo)</p>
-<p>Shows fire, gas, visitor and loud-sound alarms as light and screens in every room. A 7-class model tells a knock from talk by its loudness.</p>
-<p><b>My part:</b> solo; sensor client in C, multi-process server, sound model and the alert devices.</p>
-<p><code>Raspberry Pi 3</code> <code>ESP32-S3</code> <code>C</code> <code>Python</code><br>
-Public code, model and clips.</p>
-</td>
-<td width="50%" valign="top">
-<p align="center"><img src="assets/another.png" width="72" height="72" alt="Another logo"><br>
-<b><a href="https://github.com/composedly13/Another">Another</a></b><br>
-Text Mining course project, team of four</p>
-<p>Puts 56,963 Korean hiring news articles against 3,274 job postings with one skill dictionary. The news says AI; the postings ask for the stack.</p>
-<p><b>My part:</b> repository and pipeline, the news-against-postings analysis and the report.</p>
-<p><code>Text mining</code> <code>KoNLPy</code> <code>BERTopic</code> <code>scikit-learn</code><br>
-Public code and results.</p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<p align="center"><img src="assets/coinflip.png" width="72" height="72" alt="Coinflip logo"><br>
-<b><a href="https://github.com/composedly13/Showcase/blob/main/coinflip/README.md">Coinflip</a></b><br>
-<img src="assets/badge-bronze.png" width="14" height="14" align="absmiddle" alt="Bronze Award, 2026" title="Bronze Award, 2026"><img src="assets/paper.png" width="14" height="14" align="absmiddle" alt="paper"> DCS Fall</p>
-<p>Shows that the ripple in ESP32 Wi-Fi CSI from a two-antenna router flips its sign at random, like a coin, and compares two ways to handle it.</p>
-<p><b>My part:</b> first author; board firmware, recording, analysis and the paper.</p>
-<p><code>Wi-Fi CSI</code> <code>ESP32-S3</code> <code>ESP-IDF</code> <code>NumPy</code><br>
-Code on request.</p>
-</td>
-<td width="50%" valign="top">
-<p align="center"><img src="assets/tokengangdo.png" width="72" height="72" alt="TokenRobber logo"><br>
-<b><a href="https://github.com/composedly13/Showcase/blob/main/tokenrobber/README.md">TokenRobber</a></b><br>
-<img src="assets/badge-special.png" width="14" height="14" align="absmiddle" alt="Sponsor Award, 2026" title="Sponsor Award, 2026"> AI·SW Digital Competition</p>
-<p>Predicts which of 14 actions an AI coding agent takes next, within 1 GB and 10 minutes. A small model learns from larger ones.</p>
-<p><b>My part:</b> Qwen3-0.6B distillation (public score 0.7779 to 0.7882), slides and poster.</p>
-<p><code>PyTorch</code> <code>Transformers</code> <code>Distillation</code> <code>Qwen3</code><br>
-9th of 269 teams. Code private.</p>
-</td>
+<td width="38%" valign="top"><a href="https://github.com/composedly13/ESP32-CSI-RippleSign"><img src="assets/fig-ripplesign.png" width="100%" alt="Walking detection by method: raw 0.389, sign rescaling 0.822"></a></td>
+<td valign="top"><b>Frame-Preserving Correction of Random Ripple Sign Inversion in ESP32 Wi-Fi Channel State Information for Device-Free Human Motion Sensing</b><br>
+<sub>Taeyoun Kim. Preprint, 2026.</sub><br><br>
+With the two-antenna router studied, the ripple in ESP32 Wi-Fi CSI flips its sign at random from frame to frame, which weakens motion detection. Rescaling the flipped frames keeps every frame and raises walking detection from <b>0.389 to 0.822</b> AUC (frame-to-frame change).<br><br>
+<a href="https://github.com/composedly13/ESP32-CSI-RippleSign">Code</a> | <a href="https://doi.org/10.57967/hf/12770">Data</a> | <a href="https://doi.org/10.5281/zenodo.25593950">Code DOI</a></td>
 </tr>
 </table>
 
-## 2026
+## Conference papers
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/timeline-2026f-dark.png">
-  <img src="assets/timeline-2026f-light.png" alt="2026 timeline: five competition awards and four conference papers">
-</picture>
+- **Wi-Fi, sound and LLM fusion for fall detection at home**, DCS Fall 2026, first author. <img src="assets/badge-gold.png" width="14" height="14" align="absmiddle" alt=""> Gold Award. [Summary](https://github.com/composedly13/Showcase/blob/main/safewave/README.md)
+- **Ripple sign inversion in ESP32 Wi-Fi CSI**, DCS Fall 2026, first author. <img src="assets/badge-bronze.png" width="14" height="14" align="absmiddle" alt=""> Bronze Award. [Summary](https://github.com/composedly13/Showcase/blob/main/coinflip/README.md)
+- **Spatial semantic segmentation of sound scenes (DCASE 2026)**, KSSS Fall 2026, first author.
+- **Design of a multimodal fall detection system**, DCS Summer 2026, co-author. <img src="assets/badge-bronze.png" width="14" height="14" align="absmiddle" alt=""> Bronze Award.
 
+## Projects
+
+| Project | My part | 2026 award |
+|---|---|---|
+| <img src="assets/drrk.png" width="20" height="20" align="absmiddle" alt=""> **[Drrk](https://github.com/composedly13/Showcase/blob/main/drrk/README.md)**<br>Counts luggage by the rattle of its wheels to forecast crowding on airport train platforms | Team lead; sensing, recording, model | <img src="assets/badge-grand.png" width="14" height="14" align="absmiddle" alt=""> Grand Prize, RAIL x AIR Hackathon |
+| <img src="assets/aitkoo.png" width="20" height="20" align="absmiddle" alt=""> **[Aitkoo](https://github.com/composedly13/Aitkoo)**<br>Camera-free fall alerts for hospital beds, from Wi-Fi CSI | Team lead; firmware, CSI collection, model | <img src="assets/badge-top.png" width="14" height="14" align="absmiddle" alt=""> Top Excellence Award, AI Hack Camp |
+| <img src="assets/gonogo.png" width="20" height="20" align="absmiddle" alt=""> **[GoNoGo](https://github.com/composedly13/GoNoGo)**<br>Keeps Matter automations from fighting over one light | Team lead; Matter firmware, command tracing | <img src="assets/badge-excellence.png" width="14" height="14" align="absmiddle" alt=""> Excellence Award, Matter AX Sprint |
+| <img src="assets/safewave.png" width="20" height="20" align="absmiddle" alt=""> **[SafeWave](https://github.com/composedly13/Showcase/blob/main/safewave/README.md)**<br>Notices a fall at home from Wi-Fi, sound and a language model | Firmware, Wi-Fi recording, fall model | <img src="assets/badge-silver-trophy.png" width="14" height="14" align="absmiddle" alt=""> Silver Award, AI·SW Festival |
+| <img src="assets/tokengangdo.png" width="20" height="20" align="absmiddle" alt=""> **[TokenRobber](https://github.com/composedly13/Showcase/blob/main/tokenrobber/README.md)**<br>Predicts the next action of an AI coding agent with a small model | Qwen3-0.6B distillation | <img src="assets/badge-special.png" width="14" height="14" align="absmiddle" alt=""> Sponsor Award, AI·SW Digital Competition |
+| <img src="assets/banjak.png" width="20" height="20" align="absmiddle" alt=""> **[Banjak](https://github.com/composedly13/Banjak)**<br>Shows alarms and knocks at home as light and screens | Solo course project |  |
+| <img src="assets/another.png" width="20" height="20" align="absmiddle" alt=""> **[Another](https://github.com/composedly13/Another)**<br>Compares 56,963 hiring news articles with 3,274 job postings | Gap analysis, pipeline, report |  |
 
 ---
 
 **한국어 요약**
 
-한신대학교 신호 증강 지능 연구실(SAI Lab) 학부연구생입니다. 보드 펌웨어부터 데이터 수집, 신호 분석,
-모델까지 센싱 시스템을 처음부터 끝까지 만들고, 음원 분리와 공간 음향을 공부하고 있습니다. 2026년에는 와이파이 채널 상태
-정보로 병상 낙상을 알리는 Aitkoo(AI Hack Camp 최우수상), 캐리어 바퀴 소리로 공항철도 혼잡을 예측하는 Drrk(내일路 해커톤
-대상), Matter 자동화 충돌을 막는 GoNoGo(Matter AX Sprint 우수상), 와이파이와 소리로 집 안의 낙상을 알아차리는 SafeWave(캡스톤,
-한신 AI·SW 페스티벌 은상)를 만들었고, 수업 과제로 소리를 빛과 화면으로 알려 주는 Banjak(반짝)을 혼자
-만들고, 채용 뉴스와 실제 공고의 요구 역량을 비교한 Another를 팀으로 만들었습니다. 와이파이 CSI 리플의 부호가 동전처럼 무작위로
-뒤집힌다는 것을 보인 Coinflip은 DCS 추계 동상 논문의 저장소입니다. 팀 토큰강도(TokenRobber)로 AI·SW중심대학 디지털 경진대회에서
-후원기업상을 받았고, 큰 모델의 판단을 작은 Qwen 모델에 옮기는 지식 증류 실험을 맡았습니다. Drrk, SafeWave, Coinflip, TokenRobber의 코드는 비공개이고, 소개 페이지는 [Showcase](https://github.com/composedly13/Showcase)에 있습니다.
+한신대학교 신호 증강 지능 연구실(SAI Lab) 학부연구생입니다. 와이파이 채널 상태 정보(CSI)와 소리를 다루며, 센서에서 모델로 가는 길에 생기는 신호 오류를 찾아 바로잡는 연구를 합니다. 앞으로는 음원 분리와 공간 음향을 연구하려 합니다.
