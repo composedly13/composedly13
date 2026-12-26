@@ -10,14 +10,14 @@ Interested in audio source separation and spatial audio.
 
 <table>
 <tr>
-<td width="38%" valign="top"><a href="https://github.com/composedly13/ESP32-CSI-TimingPitfalls"><img src="assets/fig-timingpitfalls.png" width="100%" alt="Clock steps of two boards in one recording"></a></td>
+<td width="38%"><a href="https://github.com/composedly13/ESP32-CSI-TimingPitfalls"><img src="assets/fig-timingpitfalls.png" width="100%" alt="Clock steps of two boards in one recording"></a></td>
 <td valign="top"><b>Silent SNTP Clock Steps and Spurious Inter-Node Correlation from Zero-Filled Gaps in Multi-Node ESP32 Wi-Fi Channel State Information</b><br>
 <sub>Taeyoun Kim. Preprint, 2026.</sub><br><br>
 Board clocks set over the network jumped by <b>4 to 101 ms</b> in the middle of a recording while the usual quality check still read 99.8% or more. Filling empty slots with zeros also makes the boards of an empty room look correlated (up to 0.306).<br><br>
 <a href="https://github.com/composedly13/ESP32-CSI-TimingPitfalls">Code</a> | <a href="https://doi.org/10.57967/hf/12806">Data</a> | <a href="https://doi.org/10.5281/zenodo.25635325">Code DOI</a></td>
 </tr>
 <tr>
-<td width="38%" valign="top"><a href="https://github.com/composedly13/ESP32-CSI-RippleSign"><img src="assets/fig-ripplesign.png" width="100%" alt="Walking detection by method: raw 0.389, sign rescaling 0.822"></a></td>
+<td width="38%"><a href="https://github.com/composedly13/ESP32-CSI-RippleSign"><img src="assets/fig-ripplesign.png" width="100%" alt="Walking detection by method: raw 0.389, sign rescaling 0.822"></a></td>
 <td valign="top"><b>Frame-Preserving Correction of Random Ripple Sign Inversion in ESP32 Wi-Fi Channel State Information for Device-Free Human Motion Sensing</b><br>
 <sub>Taeyoun Kim. Preprint, 2026.</sub><br><br>
 With the two-antenna router studied, the ripple in ESP32 Wi-Fi CSI flips its sign at random from frame to frame, which weakens motion detection. Rescaling the flipped frames keeps every frame and raises walking detection from <b>0.389 to 0.822</b> AUC (frame-to-frame change).<br><br>
@@ -27,22 +27,61 @@ With the two-antenna router studied, the ripple in ESP32 Wi-Fi CSI flips its sig
 
 ## Conference papers
 
-- **Wi-Fi, sound and LLM fusion for fall detection at home**, DCS Fall 2026, first author. <img src="assets/badge-gold.png" width="14" height="14" align="absmiddle" alt=""> Gold Award. [Summary](https://github.com/composedly13/Showcase/blob/main/safewave/README.md)
-- **Ripple sign inversion in ESP32 Wi-Fi CSI**, DCS Fall 2026, first author. <img src="assets/badge-bronze.png" width="14" height="14" align="absmiddle" alt=""> Bronze Award. [Summary](https://github.com/composedly13/Showcase/blob/main/coinflip/README.md)
-- **Spatial semantic segmentation of sound scenes (DCASE 2026)**, KSSS Fall 2026, first author.
-- **Design of a multimodal fall detection system**, DCS Summer 2026, co-author. <img src="assets/badge-bronze.png" width="14" height="14" align="absmiddle" alt=""> Bronze Award.
+<table>
+<tr><th align="left" width="412">Paper</th><th align="left" width="162">Venue</th><th align="left" width="120">Role</th><th align="left" width="152">Award</th></tr>
+<tr><td><b><a href="https://github.com/composedly13/Showcase/blob/main/safewave/README.md">Wi-Fi, sound and LLM fusion for fall detection</a></b></td><td>DCS Fall 2026</td><td>First author</td><td>Gold Award <img src="assets/badge-gold.png" width="14" height="14" align="absmiddle" alt=""></td></tr>
+<tr><td><b><a href="https://github.com/composedly13/Showcase/blob/main/coinflip/README.md">Ripple sign inversion in ESP32 Wi-Fi CSI</a></b></td><td>DCS Fall 2026</td><td>First author</td><td>Bronze Award <img src="assets/badge-bronze.png" width="14" height="14" align="absmiddle" alt=""></td></tr>
+<tr><td><b>Spatial semantic segmentation of sound</b></td><td>KSSS Fall 2026</td><td>First author</td><td></td></tr>
+<tr><td><b>Design of a multimodal fall detection system</b></td><td>DCS Summer 2026</td><td>Co-author</td><td>Bronze Award <img src="assets/badge-bronze.png" width="14" height="14" align="absmiddle" alt=""></td></tr>
+</table>
 
 ## Projects
 
-| Project | My part | 2026 award |
-|---|---|---|
-| <img src="assets/drrk.png" width="20" height="20" align="absmiddle" alt=""> **[Drrk](https://github.com/composedly13/Showcase/blob/main/drrk/README.md)**<br>Counts luggage by the rattle of its wheels to forecast crowding on airport train platforms | Team lead; sensing, recording, model | <img src="assets/badge-grand.png" width="14" height="14" align="absmiddle" alt=""> Grand Prize, RAIL x AIR Hackathon |
-| <img src="assets/aitkoo.png" width="20" height="20" align="absmiddle" alt=""> **[Aitkoo](https://github.com/composedly13/Aitkoo)**<br>Camera-free fall alerts for hospital beds, from Wi-Fi CSI | Team lead; firmware, CSI collection, model | <img src="assets/badge-top.png" width="14" height="14" align="absmiddle" alt=""> Top Excellence Award, AI Hack Camp |
-| <img src="assets/gonogo.png" width="20" height="20" align="absmiddle" alt=""> **[GoNoGo](https://github.com/composedly13/GoNoGo)**<br>Keeps Matter automations from fighting over one light | Team lead; Matter firmware, command tracing | <img src="assets/badge-excellence.png" width="14" height="14" align="absmiddle" alt=""> Excellence Award, Matter AX Sprint |
-| <img src="assets/safewave.png" width="20" height="20" align="absmiddle" alt=""> **[SafeWave](https://github.com/composedly13/Showcase/blob/main/safewave/README.md)**<br>Notices a fall at home from Wi-Fi, sound and a language model | Firmware, Wi-Fi recording, fall model | <img src="assets/badge-silver-trophy.png" width="14" height="14" align="absmiddle" alt=""> Silver Award, AI·SW Festival |
-| <img src="assets/tokengangdo.png" width="20" height="20" align="absmiddle" alt=""> **[TokenRobber](https://github.com/composedly13/Showcase/blob/main/tokenrobber/README.md)**<br>Predicts the next action of an AI coding agent with a small model | Qwen3-0.6B distillation | <img src="assets/badge-special.png" width="14" height="14" align="absmiddle" alt=""> Sponsor Award, AI·SW Digital Competition |
-| <img src="assets/banjak.png" width="20" height="20" align="absmiddle" alt=""> **[Banjak](https://github.com/composedly13/Banjak)**<br>Shows alarms and knocks at home as light and screens | Solo course project |  |
-| <img src="assets/another.png" width="20" height="20" align="absmiddle" alt=""> **[Another](https://github.com/composedly13/Another)**<br>Compares 56,963 hiring news articles with 3,274 job postings | Gap analysis, pipeline, report |  |
+<table>
+<tr><th width="40"></th><th align="left" width="306">Project</th><th align="left" width="186">My part</th><th align="left" width="210">2026</th></tr>
+<tr>
+<td width="40"><a href="https://github.com/composedly13/Showcase/blob/main/drrk/README.md"><img src="assets/drrk.png" width="40" height="40" alt="Drrk logo"></a></td>
+<td><b><a href="https://github.com/composedly13/Showcase/blob/main/drrk/README.md">Drrk</a></b><br>Forecasts crowding from luggage rattle</td>
+<td>Team lead<br>Sensing, data, model</td>
+<td>Grand Prize <img src="assets/badge-grand.png" width="14" height="14" align="absmiddle" alt=""><br>RAIL x AIR Hackathon</td>
+</tr>
+<tr>
+<td width="40"><a href="https://github.com/composedly13/Aitkoo"><img src="assets/aitkoo.png" width="40" height="40" alt="Aitkoo logo"></a></td>
+<td><b><a href="https://github.com/composedly13/Aitkoo">Aitkoo</a></b><br>Camera-free fall alerts for hospitals</td>
+<td>Team lead<br>Firmware, CSI, model</td>
+<td>Top Excellence Award <img src="assets/badge-top.png" width="14" height="14" align="absmiddle" alt=""><br>AI Hack Camp</td>
+</tr>
+<tr>
+<td width="40"><a href="https://github.com/composedly13/GoNoGo"><img src="assets/gonogo.png" width="40" height="40" alt="GoNoGo logo"></a></td>
+<td><b><a href="https://github.com/composedly13/GoNoGo">GoNoGo</a></b><br>Keeps Matter automations from clashing</td>
+<td>Team lead<br>Firmware, tracing</td>
+<td>Excellence Award <img src="assets/badge-excellence.png" width="14" height="14" align="absmiddle" alt=""><br>Matter AX Sprint</td>
+</tr>
+<tr>
+<td width="40"><a href="https://github.com/composedly13/Showcase/blob/main/safewave/README.md"><img src="assets/safewave.png" width="40" height="40" alt="SafeWave logo"></a></td>
+<td><b><a href="https://github.com/composedly13/Showcase/blob/main/safewave/README.md">SafeWave</a></b><br>Notices a fall by Wi-Fi and sound</td>
+<td>Team member<br>Firmware, CSI, model</td>
+<td>Silver Award <img src="assets/badge-silver-trophy.png" width="14" height="14" align="absmiddle" alt=""><br>AI·SW Festival</td>
+</tr>
+<tr>
+<td width="40"><a href="https://github.com/composedly13/Showcase/blob/main/tokenrobber/README.md"><img src="assets/tokengangdo.png" width="40" height="40" alt="TokenRobber logo"></a></td>
+<td><b><a href="https://github.com/composedly13/Showcase/blob/main/tokenrobber/README.md">TokenRobber</a></b><br>Predicts a coding agent's next action</td>
+<td>Team member<br>Qwen3-0.6B distillation</td>
+<td>Sponsor Award <img src="assets/badge-special.png" width="14" height="14" align="absmiddle" alt=""><br>AI·SW Digital Competition</td>
+</tr>
+<tr>
+<td width="40"><a href="https://github.com/composedly13/Banjak"><img src="assets/banjak.png" width="40" height="40" alt="Banjak logo"></a></td>
+<td><b><a href="https://github.com/composedly13/Banjak">Banjak</a></b><br>Turns alarms and knocks into light</td>
+<td>Solo<br>Firmware, server, model</td>
+<td>Course project<br>AIoT Design</td>
+</tr>
+<tr>
+<td width="40"><a href="https://github.com/composedly13/Another"><img src="assets/another.png" width="40" height="40" alt="Another logo"></a></td>
+<td><b><a href="https://github.com/composedly13/Another">Another</a></b><br>Compares hiring news with job ads</td>
+<td>Team member<br>Pipeline, analysis, report</td>
+<td>Course project<br>Text Mining</td>
+</tr>
+</table>
 
 ---
 
