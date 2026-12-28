@@ -41,7 +41,7 @@ With the two-antenna router studied, the ripple in ESP32 Wi-Fi CSI flips its sig
 <tr><th width="66"></th><th align="left" width="300">Project</th><th align="left" width="190">My part</th><th align="left" width="290">Award</th></tr>
 <tr>
 <td width="66"><a href="https://github.com/composedly13/Showcase/blob/main/drrk/README.md"><img src="assets/drrk.png" width="40" height="40" alt="Drrk logo"></a></td>
-<td><b><a href="https://github.com/composedly13/Showcase/blob/main/drrk/README.md">Drrk</a></b><br>Forecasts crowding from luggage rattle</td>
+<td><b><a href="https://github.com/composedly13/Showcase/blob/main/drrk/README.md">Drrk</a></b><br>Gauges airport crowding by luggage rattle</td>
 <td>Team lead<br>Sensing, data, model</td>
 <td>Grand Prize <img src="assets/badge-grand.png" width="14" height="14" align="absmiddle" alt=""><br>RAIL x AIR Hackathon</td>
 </tr>
