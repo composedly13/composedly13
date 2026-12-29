@@ -19,9 +19,9 @@ Board clocks set over the network jumped by <b>4 to 101 ms</b> in the middle of 
 <tr>
 <td width="38%"><a href="https://github.com/composedly13/ESP32-CSI-RippleSign"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/sign-rescaling-dark.png"><img src="assets/sign-rescaling-light.png" width="100%" alt="Walking detection AUC rises from 0.389 with the raw signal to 0.822 with sign rescaling"></picture></a></td>
 <td valign="top"><b>Frame-Preserving Correction of Random Ripple Sign Inversion in ESP32 Wi-Fi Channel State Information for Device-Free Human Motion Sensing</b><br>
-<sub>Taeyoun Kim. Preprint, 2026.</sub><br><br>
+<sub>Taeyoun Kim. Preprints.org, 2026.</sub><br><br>
 With the two-antenna router studied, the ripple in ESP32 Wi-Fi CSI flips its sign at random from frame to frame, which weakens motion detection. Rescaling the flipped frames keeps every frame and raises walking detection from <b>0.389 to 0.822</b> AUC (frame-to-frame change).<br><br>
-<a href="https://github.com/composedly13/ESP32-CSI-RippleSign">Code</a> | <a href="https://doi.org/10.57967/hf/12770">Data</a> | <a href="https://doi.org/10.5281/zenodo.25593950">Code DOI</a></td>
+<a href="https://doi.org/10.20944/preprints202612.3149.v1">Paper</a> | <a href="https://github.com/composedly13/ESP32-CSI-RippleSign">Code</a> | <a href="https://doi.org/10.57967/hf/12770">Data</a> | <a href="https://doi.org/10.5281/zenodo.25593950">Code DOI</a> | <a href="https://www.youtube.com/watch?v=BVqrXWy6JRI">Video</a></td>
 </tr>
 </table>
 
